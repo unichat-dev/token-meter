@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-11T21:58:15Z",
+ "generatedAt": "2026-12-16T01:12:06Z",
  "source": "litellm/model_prices_and_context_window.json (MIT)",
  "note": "Community-maintained estimates, not vendor invoices.",
  "models": {
@@ -628,6 +628,13 @@
    "cacheWritePerMTok": 0.125,
    "webSearchPerRequest": 0.01
   },
+  "gpt-6-luna-healthcare": {
+   "inputPerMTok": 0.1,
+   "outputPerMTok": 0.5,
+   "cacheReadPerMTok": 0.01,
+   "cacheWritePerMTok": 0.125,
+   "webSearchPerRequest": 0.01
+  },
   "gpt-6-rosalind": {
    "inputPerMTok": 10.0,
    "outputPerMTok": 50.0,
@@ -655,6 +662,13 @@
    "webSearchPerRequest": 0.01
   },
   "gpt-6.1-terra": {
+   "inputPerMTok": 1.0,
+   "outputPerMTok": 5.0,
+   "cacheReadPerMTok": 0.05,
+   "cacheWritePerMTok": 1.25,
+   "webSearchPerRequest": 0.01
+  },
+  "gpt-6.1-terra-healthcare": {
    "inputPerMTok": 1.0,
    "outputPerMTok": 5.0,
    "cacheReadPerMTok": 0.05,
@@ -697,6 +711,13 @@
    "webSearchPerRequest": 0.01
   },
   "gpt-6.3-astra": {
+   "inputPerMTok": 8.0,
+   "outputPerMTok": 40.0,
+   "cacheReadPerMTok": 0.4,
+   "cacheWritePerMTok": 10.0,
+   "webSearchPerRequest": 0.01
+  },
+  "gpt-6.3-astra-healthcare": {
    "inputPerMTok": 8.0,
    "outputPerMTok": 40.0,
    "cacheReadPerMTok": 0.4,
