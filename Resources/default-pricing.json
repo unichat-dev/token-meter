@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T01:12:06Z",
+ "generatedAt": "2026-12-22T12:42:17Z",
  "source": "litellm/model_prices_and_context_window.json (MIT)",
  "note": "Community-maintained estimates, not vendor invoices.",
  "models": {
@@ -154,6 +154,14 @@
    "cacheWrite1hPerMTok": 8.0,
    "webSearchPerRequest": 0.01
   },
+  "claude-opus-5-6": {
+   "inputPerMTok": 4.0,
+   "outputPerMTok": 20.0,
+   "cacheReadPerMTok": 0.2,
+   "cacheWritePerMTok": 5.0,
+   "cacheWrite1hPerMTok": 8.0,
+   "webSearchPerRequest": 0.01
+  },
   "claude-sonnet-4-5": {
    "inputPerMTok": 3.0,
    "outputPerMTok": 15.0,
@@ -194,6 +202,14 @@
    "webSearchPerRequest": 0.01
   },
   "claude-sonnet-5-5": {
+   "inputPerMTok": 2.0,
+   "outputPerMTok": 10.0,
+   "cacheReadPerMTok": 0.1,
+   "cacheWritePerMTok": 2.5,
+   "cacheWrite1hPerMTok": 4.0,
+   "webSearchPerRequest": 0.01
+  },
+  "claude-sonnet-5-6": {
    "inputPerMTok": 2.0,
    "outputPerMTok": 10.0,
    "cacheReadPerMTok": 0.1,
@@ -696,6 +712,12 @@
    "cacheWritePerMTok": 10.0,
    "webSearchPerRequest": 0.01
   },
+  "gpt-6.2-cyber": {
+   "inputPerMTok": 40.0,
+   "outputPerMTok": 200.0,
+   "cacheReadPerMTok": 2.0,
+   "cacheWritePerMTok": 50.0
+  },
   "gpt-6.2-sol": {
    "inputPerMTok": 2.0,
    "outputPerMTok": 10.0,
@@ -718,6 +740,13 @@
    "webSearchPerRequest": 0.01
   },
   "gpt-6.3-astra-healthcare": {
+   "inputPerMTok": 8.0,
+   "outputPerMTok": 40.0,
+   "cacheReadPerMTok": 0.4,
+   "cacheWritePerMTok": 10.0,
+   "webSearchPerRequest": 0.01
+  },
+  "gpt-6.3-astra-law": {
    "inputPerMTok": 8.0,
    "outputPerMTok": 40.0,
    "cacheReadPerMTok": 0.4,
